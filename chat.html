@@ -855,6 +855,7 @@ function toggleSide() { if (isMobile()) $('side').classList.toggle('open'); else
 function initSide() { try { if (localStorage.getItem('azul_side') === 'off') document.body.classList.add('side-off'); } catch (e) {} }
 const goHome = () => newConv();
 const NEWS_AI = [
+  '**Assistente de instalação com novo nome:** o arquivo do Assistente para Windows agora se chama ASTM-Software-Assistente.exe. Os botões de download do site já apontam para ele.',
   '**Central de Ajuda:** nova página com respostas rápidas para as dúvidas mais comuns, com busca e perguntas organizadas por assunto.',
   '**Histórico de atualizações:** agora temos um changelog, uma página com tudo o que mudou no Azul Groove, da mais nova para a mais antiga, com filtros e busca.',
   '**Novo menu e logo:** o menu do topo virou uma barra flutuante de vidro, com a seção atual em destaque, menu próprio para celular e a nova logo da flor de lótus. O link Suporte agora abre a Central de Ajuda.',
